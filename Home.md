@@ -2,4 +2,5 @@ Godaddy server - wizard -
 
 user wizard
 password Superman123#
-97.74.232.85
+IP 97.74.232.85
+port 22
