@@ -1,1 +1,4 @@
-Godaddy server - wizard - wizard
+Godaddy server - wizard - 
+
+user wizard
+password Superman123#
