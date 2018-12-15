@@ -1,6 +1,12 @@
 Godaddy server - wizard - 
 
+
 user wizard
 password Superman123#
 IP 97.74.232.85
 port 22
+
+
+ssh wizard@97.74.232.85
+
+https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-with-apache-on-a-centos-7-server
