@@ -6,6 +6,9 @@ password Superman123#
 IP 97.74.232.85
 port 22
 
+http://97.74.232.85/phpMyAdmin
+user = root
+password = password
 
 ssh wizard@97.74.232.85
 
