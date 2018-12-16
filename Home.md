@@ -6,6 +6,9 @@ password Superman123#
 IP 97.74.232.85
 port 22
 
+
+ftp://97.74.232.85 wizard Superman123#
+
 http://97.74.232.85/phpMyAdmin
 user = root
 password = password
