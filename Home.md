@@ -1,9 +1,14 @@
 # # Server
-## Godaddy server - wizard - 
-## user wizard
-## password Superman123#
+ Godaddy server - wizard - 
+ user wizard
+ password Superman123#
+
+***
+
 IP 97.74.232.85
-port 22
+port 22 (ssh)
+
+***
 
 
 ftp://97.74.232.85 wizard Superman123#
