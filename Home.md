@@ -15,6 +15,8 @@ ftp://97.74.232.85 wizard Superman123#
 
 http://97.74.232.85/phpMyAdmin
 user = root
+
+
 password = password
 
 ssh wizard@97.74.232.85
@@ -28,3 +30,5 @@ godaddy user recovery name = wizardfrontend
 
 UPDATE mysql.user SET drop_priv = 'N' WHERE user='root' AND host='localhost';
 FLUSH PRIVILEGES;
+
+https://codenvy.io/dashboard/#/ide/hintonandrew510/wksp-avuk
