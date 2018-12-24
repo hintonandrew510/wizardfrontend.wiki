@@ -22,3 +22,5 @@ ssh wizard@97.74.232.85
 https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-with-apache-on-a-centos-7-server
 
 https://www.rosehosting.com/blog/how-to-install-an-ftp-server-on-centos-7/
+
+godaddy user recovery name = wizardfrontend
