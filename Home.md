@@ -24,3 +24,7 @@ https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmy
 https://www.rosehosting.com/blog/how-to-install-an-ftp-server-on-centos-7/
 
 godaddy user recovery name = wizardfrontend
+
+
+UPDATE mysql.user SET drop_priv = 'N' WHERE user='root' AND host='localhost';
+FLUSH PRIVILEGES;
