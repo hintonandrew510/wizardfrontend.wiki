@@ -32,3 +32,6 @@ UPDATE mysql.user SET drop_priv = 'N' WHERE user='root' AND host='localhost';
 FLUSH PRIVILEGES;
 
 https://codenvy.io/dashboard/#/ide/hintonandrew510/wksp-avuk
+
+
+https://www.tutorialspoint.com/compile_java_online.php
