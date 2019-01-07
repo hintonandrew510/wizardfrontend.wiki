@@ -22,10 +22,9 @@ To stop Apache:
 1. sudo systemctl stop httpd
 
 
-ProxyPass /license http://guldresourcewizard.com:8080/ProductLicense/
-ProxyPassReverse /license http://guldresourcewizard.com:8080/ProductLicense/
-ProxyPass /css/  http://test.example.com/css/
-ProxyPassReverse /css/  http://guldresourcewizard.com:8080/ProductLicense/faces/javax.faces.resource
+ProxyPass /ProductLicense http://guldresourcewizard.com:8080/ProductLicense/
+ProxyPassReverse /ProductLicense http://guldresourcewizard.com:8080/ProductLicense/
+
 
 ftp://97.74.232.85 wizard Superman123#
 
