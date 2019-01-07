@@ -10,6 +10,8 @@ port 22 (ssh)
 
 ***
 
+ProxyPass /license http://guldresourcewizard.com:8080/ProductLicense/
+ProxyPassReverse /license http://guldresourcewizard.com:8080/ProductLicense/
 
 ftp://97.74.232.85 wizard Superman123#
 
