@@ -10,6 +10,10 @@ port 22 (ssh)
 
 ***
 
+## Start ## # service httpd start. ...
+## Stop ## # service httpd stop. ...
+## Restart ## # service httpd restart. ...
+
 ProxyPass /license http://guldresourcewizard.com:8080/ProductLicense/
 ProxyPassReverse /license http://guldresourcewizard.com:8080/ProductLicense/
 
