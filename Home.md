@@ -10,12 +10,22 @@ port 22 (ssh)
 
 ***
 
-## Start ## # service httpd start. ...
-## Stop ## # service httpd stop. ...
-## Restart ## # service httpd restart. ...
+Configure Apache to Start on Boot
+And then start Apache:
+1. sudo systemctl start httpd
+Be sure that Apache starts at boot:
+1. sudo systemctl enable httpd
+Other useful commands for Apache
+To check the status of Apache:
+1. sudo systemctl status httpd
+To stop Apache:
+1. sudo systemctl stop httpd
+
 
 ProxyPass /license http://guldresourcewizard.com:8080/ProductLicense/
 ProxyPassReverse /license http://guldresourcewizard.com:8080/ProductLicense/
+ProxyPass /css/  http://test.example.com/css/
+ProxyPassReverse /css/  http://guldresourcewizard.com:8080/ProductLicense/faces/javax.faces.resource
 
 ftp://97.74.232.85 wizard Superman123#
 
