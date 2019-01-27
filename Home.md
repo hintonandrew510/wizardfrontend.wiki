@@ -21,6 +21,17 @@ To check the status of Apache:
 To stop Apache:
 1. sudo systemctl stop httpd
 
+***
+The following method is the most effective way to force git pull:
+
+
+git fetch origin master
+git reset --hard origin/master
+1
+2
+git fetch origin master
+git reset --hard origin/master
+***
 
 ProxyPass /ProductLicense http://guldresourcewizard.com:8080/ProductLicense/
 ProxyPassReverse /ProductLicense http://guldresourcewizard.com:8080/ProductLicense/
