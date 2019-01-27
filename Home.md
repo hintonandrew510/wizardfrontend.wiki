@@ -25,12 +25,10 @@ To stop Apache:
 The following method is the most effective way to force git pull:
 
 
-git fetch origin master
-git reset --hard origin/master
-1
-2
-git fetch origin master
-git reset --hard origin/master
+* git fetch origin master
+* git reset --hard origin/maste
+* git fetch origin master
+* git reset --hard origin/master
 ***
 
 ProxyPass /ProductLicense http://guldresourcewizard.com:8080/ProductLicense/
