@@ -59,6 +59,9 @@ Naming conventions
 2. The model and controller will be placed in the package folder.
 3. The  html page will be placed in the template  page folder.
 4. For example, wizardfrontend/Docs/xmlscreens/1_PresentedToPage.xaml the html page name is PresentedToPage,
-the controller name in PresentedToPageController, and model name is PresentedToPageModel, and package name is  and html page name is PresentedToPage.html
+5. the controller name in PresentedToPageController, and 
+6. model name is PresentedToPageModel, and 
+7. package name is web/page/presentedtopage/ **lower case** and 
+8. html page name is PresentedToPage.html in the template/page folder
 
 
