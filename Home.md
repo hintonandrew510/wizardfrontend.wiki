@@ -34,7 +34,7 @@ The following method is the most effective way to force git pull:
 ProxyPass /ProductLicense http://guldresourcewizard.com:8080/ProductLicense/
 ProxyPassReverse /ProductLicense http://guldresourcewizard.com:8080/ProductLicense/
 
-
+***
 ftp://97.74.232.85 wizard Superman123#
 
 http://97.74.232.85/phpMyAdmin
@@ -51,10 +51,10 @@ https://www.rosehosting.com/blog/how-to-install-an-ftp-server-on-centos-7/
 
 godaddy user recovery name = wizardfrontend
 
-
+***
 UPDATE mysql.user SET drop_priv = 'N' WHERE user='root' AND host='localhost';
 FLUSH PRIVILEGES;
-
+***
 https://codenvy.io/dashboard/#/ide/hintonandrew510/wksp-avuk
 
 
@@ -62,7 +62,7 @@ https://www.tutorialspoint.com/compile_java_online.php
 
 http://97.74.232.85:8080/ProductLicense/
 
-
+***
 Naming conventions
 1. Use the XAML  to find the name of the page. The page name will be used for the package name. The package name is lower case. The page name is the prefix for the controller and model.
 2. The model and controller will be placed in the package folder.
