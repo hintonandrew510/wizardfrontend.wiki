@@ -64,7 +64,7 @@ http://97.74.232.85:8080/ProductLicense/
 
 ***
 Naming conventions
-1. Use the XAML  to find the name of the page. The page name will be used for the package name. The package name is lower case. The page name is the prefix for the controller and model.
+1. Use the XAML  to find the name of the page. The page name will be used for the package name. The package name is lower case. The package is prefix src/main/java web.page The page name is the prefix for the controller and model.
 2. The model and controller will be placed in the package folder.
 3. The  html page will be placed in the template  page folder.
 4. For example, wizardfrontend/Docs/xmlscreens/1_PresentedToPage.xaml the html page name is PresentedToPage,
