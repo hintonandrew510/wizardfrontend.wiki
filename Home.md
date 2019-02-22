@@ -75,6 +75,7 @@ Naming conventions
 ***
 1. sudo systemctl status tomcat8
 2. CATALINA_HOME="/usr/share/tomcat"
-3. /usr/share/tomcat/webapps
+3. backup war
+4. cp /usr/share/tomcat/webapps/ProductLicense.war /home/wizard/backup/ProductLicense.war
 
 
