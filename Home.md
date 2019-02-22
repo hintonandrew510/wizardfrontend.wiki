@@ -82,4 +82,4 @@ Naming conventions
 7. stop
 8. sudo systemctl stop tomcat8
 9. sudo systemctl start tomcat8
-
+10. sudo systemctl status tomcat8
