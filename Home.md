@@ -73,7 +73,9 @@ Naming conventions
 7. package name is web/page/presentedtopage/ **lower case** and 
 8. html page name is PresentedToPage.html in the template/page folder
 ***
-sudo systemctl status tomcat8
-CATALINA_HOME="/usr/share/tomcat"
+1. sudo systemctl status tomcat8
+2. CATALINA_HOME="/usr/share/tomcat"
+
+/usr/share/tomcat/webapps
 
 
