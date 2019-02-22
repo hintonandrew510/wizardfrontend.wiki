@@ -72,5 +72,8 @@ Naming conventions
 6. model name is PresentedToPageModel, and 
 7. package name is web/page/presentedtopage/ **lower case** and 
 8. html page name is PresentedToPage.html in the template/page folder
+***
+sudo systemctl status tomcat8
+CATALINA_HOME="/usr/share/tomcat"
 
 
