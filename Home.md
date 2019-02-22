@@ -75,7 +75,6 @@ Naming conventions
 ***
 1. sudo systemctl status tomcat8
 2. CATALINA_HOME="/usr/share/tomcat"
-
-/usr/share/tomcat/webapps
+3. /usr/share/tomcat/webapps
 
 
