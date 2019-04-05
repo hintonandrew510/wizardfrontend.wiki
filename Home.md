@@ -85,3 +85,8 @@ Naming conventions
 8. sudo systemctl stop tomcat8
 9. sudo systemctl start tomcat8
 10. sudo systemctl status tomcat8
+
+
+
+ALTER TABLE `license`.`contact` 
+DROP COLUMN `emailaddress`;
