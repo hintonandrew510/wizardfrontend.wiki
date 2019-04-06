@@ -6,3 +6,6 @@
 | ClientObjectivesOnePage  | yes |yes |
 | ClientObjectivesTwoPage     | centered        |   $12 |    
 | StrategicMarketingOnePage | are neat      |    $1 |
+| StrategicMarketringTwoPage | are neat      |    $1 |
+| StrategicMarketingThreePage | are neat      |    $1 |
+
