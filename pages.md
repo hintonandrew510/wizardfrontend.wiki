@@ -10,3 +10,12 @@
 | StrategicMarketingThreePage | are neat      |    $1 |
 | StrategicMarketingThreePage | are neat      |    $1 |
 | ConfidentialClientEvaluationOnePage | are neat      |    $1 |
+| PlanAMediaPage | are neat      |    $1 |
+| PlanBMediaPage | are neat      |    $1 |
+| PlanAProposedPage | are neat      |    $1 |
+| PlanBProposedPage | are neat      |    $1 |
+| PlanADigitalROICalculatorPage | are neat      |    $1 |
+| PlanBDigitalROICalculatorPage | are neat      |    $1 |
+
+,,PlanALifetimeValuedPage,,,,MarketPlaceCompetitionPage,, 
+	, 
