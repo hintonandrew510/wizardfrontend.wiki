@@ -1,8 +1,8 @@
-| Page             | Data Form            | Slide  |
+| Page             | Data Form            | Slide  | Assigned To 
 | -------------    |:-------------:       |     -----:|
-| PresentedToPage  | yes |yes |
+| PresentedToPage  | yes |yes | Andrew
 | TeamCommitmentPage     | centered        |   $12 |    
-| MarketPlaceCompetitionPage | are neat      |    $1 |
+| MarketPlaceCompetitionPage | yes     |    no| Tina
 | ClientObjectivesOnePage  | yes |yes |
 | ClientObjectivesTwoPage     | centered        |   $12 |    
 | StrategicMarketingOnePage | are neat      |    $1 |
