@@ -1,6 +1,6 @@
-| Page             | Data Form            | Slide  | Assigned To 
-| -------------    |:-------------:       |     -----:|
-| PresentedToPage  | yes |yes | Andrew
+| Page             | Data Form            | Slide     | Assigned To 
+| -------------    |:-------------:       |     -----:|---------
+| PresentedToPage  | yes                  |yes         | Andrew
 | TeamCommitmentPage     | centered        |   $12 |    
 | MarketPlaceCompetitionPage | yes     |    no| Tina
 | ClientObjectivesOnePage  | yes |yes |
