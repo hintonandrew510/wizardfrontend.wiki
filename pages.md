@@ -9,7 +9,7 @@
 | StrategicMarketringTwoPage | yes     |    $1 |
 | StrategicMarketingThreePage | yes     |    $1 |
 | StrategicMarketingThreePage | yes      |    $1 |
-| ConfidentialClientEvaluationOnePage | are neat      |    $1 |
+| ConfidentialClientEvaluationOnePage | no      |    Andrew |
 | TargetMarkingPage | no      |    $1 |
 | PlanAProposedPage | yes     |    $1 |
 | PlanABEPPage | no      |    $1 |
