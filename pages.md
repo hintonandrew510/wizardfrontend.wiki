@@ -10,13 +10,13 @@
 | StrategicMarketingThreePage | yes     |    $1 |
 | StrategicMarketingThreePage | yes      |    $1 |
 | ConfidentialClientEvaluationOnePage | no      |    Andrew |
-| TargetMarkingPage | no      |    $1 |
+| TargetMarkingPage | no      |    Tina |
 | PlanAProposedPage | yes     |    $1 |
-| PlanABEPPage | no      |    $1 |
+| PlanABEPPage | no      |    Tina |
 | PlanBProposedPage | yes      |    $1 |
-| PlanBBEPPage | no    |    $1 |
+| PlanBBEPPage | no    |    Tina |
 | PlanALifetimeValuedPage | yes      |    $1 |
-| PlanBLifetimeValuedPage | are neat      |    $1 |
+| PlanBLifetimeValuedPage | no      |    Tina |
 | PlanAMediaPage | yes      |    $1 |
 | PlanBMediaPage | yes      |    $1 |
 | PlanADigitalROICalculatorPage | yes      |    $1 |
