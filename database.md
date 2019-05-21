@@ -3,5 +3,6 @@
 `sudo systemctl enable mariadb`
 `sudo systemctl start mariadb`
 3. ph admin http://97.74.232.85/phpMyAdmin user = root password = password
+4, cron job /etc/cron.daily
 
 
