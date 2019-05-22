@@ -19,9 +19,9 @@ echo "mysqldump started at $(date +'%d-%m-%Y %H:%M:%S')" >> "$logfile"
 mysqldump --user=root --password=password --default-character-set=utf8 license $
 if [ "$?" -eq 0 ]
 then
-   echo "worked" | ssmtp hintonandrew510@gmail.com
+   echo "worked" | ssmtp 9193890567@mms.att.net
 else
-    echo "Mysqldump encountered a problem look in log for information"| ssmtp hintonandrew510@gmail.com
+    echo "Mysqldump encountered a problem look in log for information"| ssmtp 9193890567@mms.att.net
 fi
 echo "mysqldump finished at $(date +'%d-%m-%Y %H:%M:%S')" >> "$logfile"
 chown wizard "$fullpathbackupfile"
