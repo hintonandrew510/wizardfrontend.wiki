@@ -1,8 +1,8 @@
 | Page             | Data Form            | Slide     | Assigned To 
 | -------------    |:-------------:       |     -----:|---------
-| PresentedToPage  | yes                  |yes         | Andrew
-| TeamCommitmentPage     | yes        |   $12 |    
-| MarketPlaceCompetitionPage | yes     |    no| Tina
+|PresentedToPage| yes                  |yes         | Andrew
+|TeamCommitmentPage| yes        |   yes |    
+|MarketPlaceCompetitionPage | yes     |    no| Tina
 | ClientObjectivesOnePage  | yes |yes |
 | ClientObjectivesTwoPage     | yes        |   $12 |    
 | StrategicMarketingOnePage | yes      |    $1 |
