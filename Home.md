@@ -63,6 +63,7 @@ https://www.tutorialspoint.com/compile_java_online.php
 http://97.74.232.85:8080/ProductLicense/
 
 http://97.74.232.85:8080/webmarket-0.0.1/index.html
+http://97.74.232.85:8080/scr/index.html (user = test@aol.com password = t) 
 
 ***
 Naming conventions
