@@ -4,4 +4,7 @@
 4. ftp://97.74.232.85 wizard Superman123#
 5.Deploy sudo cp /home/wizard/scrs.war /opt/tomcat/webapps/scr.war
 
+sudo cp/home/wizard/backup/scrs.war /opt/tomcat/webapps/scr.war
+
+
 wizard:Superman123#@97.74.232.85
