@@ -1,3 +1,5 @@
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -92,7 +94,7 @@ if ('content' in document.createElement('template')) {
     var clone = document.importNode(template.content, true);
     var td = clone.querySelectorAll("td");
     td[0].textContent = "www";
-    td[1].textContent = "1";
+    td[1].textContent = "2";
 
     tbody.appendChild(clone);
 
@@ -109,6 +111,37 @@ if ('content' in document.createElement('template')) {
   // the HTML template element is not supported.
 }
 </script>
+
+
+<script>
+// Test to see if the browser supports the HTML template element by checking
+// for the presence of the template element's content attribute.
+if ('content' in document.createElement('template')) {
+
+    // Instantiate the table with the existing HTML tfoot
+    // and the row with the template
+    var template = document.querySelector('#footerrow');
+
+    // Clone the new row and insert it into the table
+    var tfoot = document.querySelector("tfoot");
+    var clone = document.importNode(template.content, true);
+    var td = clone.querySelectorAll("td");
+    td[1].textContent = "1";
+    td[2].textContent = "2";
+
+    tfoot.appendChild(clone);
+
+  
+
+} else {
+  // Find another way to add the rows to the table because 
+  // the HTML template element is not supported.
+}
+</script>
+
+
+
+
+
 </body>
 </html>
-
