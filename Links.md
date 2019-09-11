@@ -1,1 +1,7 @@
 <a href="http://97.74.232.85/log.html"> Application  Logs </a>
+
+<a href="http://97.74.232.85:8080/ProductLicense/"> Product License </a>
+
+<a href="http://97.74.232.85:8080/webmarket-0.0.1/index.html"> Maintain Agents </a>
+
+<a href="http://97.74.232.85:8080/scr/index.html">  SCr (user = test@aol.com password = t) </a> 
