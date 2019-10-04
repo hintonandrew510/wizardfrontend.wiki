@@ -5,36 +5,32 @@
     <script type="text/javascript">
     
        class ChartDataPoint {
-    constructor(x, y) {
-        this.x = x;
-        this.y = y;
+    constructor(year, sales, expenses, profit) {
+        this.year = year;
+        this.sales= sales;
+        this.expenses = expenses;
+        this.profit= profit;
     }
-    toString() {
-        return '(' + this.x + ', ' + this.y + ')';
-    }
+  
 }
       
       
       var arrayClass= [];
-        let x = new ChartDataPoint("work",2); 
-         let y = new ChartDataPoint("Home",2); 
-          let w = new ChartDataPoint("School",2);
+        let x = new ChartDataPoint("2012",2,3,5); 
+         let y = new ChartDataPoint("2011",2,3,4); 
+          let w = new ChartDataPoint("2013",1,2,2);
        arrayClass.push(x);
        arrayClass.push(y);
             arrayClass.push(w);
-      function add (name, value) {
-              let x = new ChartDataPoint(1,2); 
-   
-      }
+      
 
 
 
       // Load the Visualization API and the corechart package.
-      google.charts.load('current', {'packages':['corechart']});
-
-
-      // Set a callback to run when the Google Visualization API is loaded.
+       google.charts.load('current', {'packages':['bar']});
       google.charts.setOnLoadCallback(drawChart);
+
+
 
       // Callback that creates and populates a data table,
       // instantiates the pie chart, passes in the data and
@@ -45,23 +41,31 @@
 
 
        var data = new google.visualization.DataTable();
-         data.addColumn('string', 'Topping');
-          data.addColumn('number', 'Slices');
+          data.addColumn('string', 'Topping');
+          data.addColumn('number', 'sales');
+ data.addColumn('number', 'expenses');
+ data.addColumn('number', 'profit');
        
+        data.addRow('Year', 'Sales', 'Expenses', 'Profit');
         for (i = 0; i < arrayClass.length; i++) {
-            var name = name = arrayClass[i].x;
-            value = arrayClass[i].y;
-            data.addRow([name + 1, value]);
+           // var name = name = arrayClass[i].x;
+            //value = arrayClass[i].y;
+            
+            data.addRow([arrayClass[i].year, arrayClass[i].sales,arrayClass[i].expenses,arrayClass[i].profit]);
           
         }
       
-       
+         var options = {
+          chart: {
+            title: 'Company Performance',
+            subtitle: 'Sales, Expenses, and Profit: 2014-2017',
+            'width':400,
+             'height':300
+          }
+        };
 
       
-        // Set chart options
-        var options = {'title':'How Much Pizza I Ate Last Night',
-                       'width':400,
-                       'height':300};
+     
 
         // Instantiate and draw our chart, passing in some options.
         var chart = new google.visualization.PieChart(document.getElementById('chart_div'));
