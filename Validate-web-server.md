@@ -1,5 +1,7 @@
 $ curl -Is http://www.droptips.com | head -n 1
 
+/etc/cron.hourly	First minute of every hour
+/etc/cron.daily	        Between 3:05 AM to 10.55 PM each day
 
 One of many:
 
