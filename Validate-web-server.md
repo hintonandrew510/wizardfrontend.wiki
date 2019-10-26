@@ -1,0 +1,1 @@
+$ curl -Is http://www.droptips.com | head -n 1
