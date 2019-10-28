@@ -1,46 +1,12 @@
-<html>
-  <head>
-     <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
-  <script type="text/javascript">
-    google.charts.load("current", {packages:['corechart']});
-    google.charts.setOnLoadCallback(drawChart);
-    function drawChart() {
-      var data = google.visualization.arrayToDataTable([
-        ["Element", "Density", { role: "style" } ],
-        ["Jan", 7000, "red"],
-        ["Feb", 9000, "blue"],
-        ["Mar", 8000, "green"],
-        ["Apr", 5600, "green"],
-         ["May", 6000, "red"],
-          ["Jun", 8000, "green"],
-           ["Jul", 5555, "green"],
-            ["Aug", 7777, "green"],
-            ["Sep", 8787, "green"],
-           ["Oct", 5678, "blue"],
-            ["Nov", 7777, "green"],
-            ["Dec", 5000, "blue"]
-      ]);
+<?xml version="1.0" ?><!DOCTYPE svg  PUBLIC '-//W3C//DTD SVG 1.1//EN'  'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'>
+<svg height="40px" style="enable-background:new 0 0 32 24;" version="1.1" viewBox="0 0 32 24" width="40px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><g id="Layer_1"/>
+<g id="curved_x5F_arrow">
+<path d="M28,14c0-7.73-6.27-14-14-14S0,6.27,0,14C0,8.477,4.477,4,10,4s10,4.477,10,10v2h-4l8,8l8-8h-4V14z" style="fill:red;"/>
+</g>
+</svg>
 
-      var view = new google.visualization.DataView(data);
-      view.setColumns([0, 1,
-                       { calc: "stringify",
-                         sourceColumn: 1,
-                         type: "string",
-                         role: "annotation" },
-                       2]);
-
-      var options = {
-        title: "Density of Precious Metals, in g/cm^3",
-        width: 900,
-        height: 800,
-        bar: {groupWidth: "30"},
-        legend: { position: "none" },
-      };
-      var chart = new google.visualization.ColumnChart(document.getElementById("columnchart_values"));
-      chart.draw(view, options);
-  }
-  </script>
-<div id="columnchart_values" style="width: 900px; height: 700px;"></div>
-
-Loading
-</html>
+<svg height="40px" style="enable-background:new 24 32 0 0;" version="1.1" viewBox="0 0 32 24" width="40px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><g id="Layer_1"/>
+<g id="curved_x5F_arrow">
+<path d="M28,14c0-7.73-6.27-14-14-14S0,6.27,0,14C0,8.477,4.477,4,10,4s10,4.477,10,10v2h-4l8,8l8-8h-4V14z" style="fill:red;"/>
+</g>
+</svg>
