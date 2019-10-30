@@ -2,9 +2,20 @@
 <html>
    <head>
       <title>Page Title</title>
+      <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
    </head>
    <body>
       <style>
+         .vertical-center {
+         margin: 0;
+         position: absolute;
+         top: 50%;
+         -ms-transform: translateY(-50%);
+         transform: translateY(-50%);
+         }
+         p.big {
+         line-height: 1.8;
+         }
          .flip {
          transform: scale(-1,1);
          }
@@ -58,7 +69,72 @@
          font-size: large;
          font-weight: bold;
          }
+         input[type="checkbox"]{
+         -webkit-appearance: initial;
+         appearance: initial;
+         background: gray;
+         width: 40px;
+         height: 40px;
+         border: none;
+         position: relative;
+         }
+         input[type="checkbox"]:checked {
+         background: red;
+         }
+         input[type="checkbox"]:checked:after {
+         /* Heres your symbol replacement */
+         content: "X";
+         color: #fff;
+         /* The following positions my tick in the center, 
+         * but you could just overlay the entire box
+         * with a full after element with a background if you want to */
+         position: absolute;
+         left: 50%;
+         top: 50%;
+         -webkit-transform: translate(-50%,-50%);
+         -moz-transform: translate(-50%,-50%);
+         -ms-transform: translate(-50%,-50%);
+         transform: translate(-50%,-50%);
+         /*
+         * If you want to fully change the check appearance, use the following:
+         * content: " ";
+         * width: 100%;
+         * height: 100%;
+         * background: blue;
+         * top: 0;
+         * left: 0;
+         */
+         }
       </style>
+      <div  class="w3-container">
+         <p>
+         <h3>Determining a business’ needed investment in target.</h3>
+      </div>
+      <div class="w3-row">
+         <p>A. What percentage of your “target” consumers are Men? </p>
+      </div>
+      <div class="w3-row">
+         <p>B. What is the perceived income of your “target” consumer’s household </p>
+      </div>
+      <div class="w3-row">
+         <div class="w3-col m1 w3-center"><input type="checkbox" /></div>
+         <div class="w3-col m2 w3-center">Under 50+</div>
+         <div class="w3-col m1 w3-center"><input type="checkbox" /></div>
+         <div class="w3-col m2 w3-center">Under 50+</div>
+         <div class="w3-col m1 w3-center"><input type="checkbox" /></div>
+         <div class="w3-col m2 w3-center">Under 50+</div>
+         <div class="w3-col m1 w3-center"><input type="checkbox" /></div>
+         <div class="w3-col m2 w3-center">Under 50+</div>
+      </div>
+      <div>
+         <p>
+            C. How else would you describe your ideal “target” consumer  (i.e. geo-targeting, home value, behavior,    lifestyle, interests, family structure, etc)? 
+         </p>
+      </div>
+      <div>
+         <h4>A Lenograph is a picture of consumption by target values expressed by ratings 1-10, ten being highest.</h4>
+      </div>
+      </div>
       <div class='some-page-wrapper'>
          <div class='row'>
             <div class='column no-border'>
