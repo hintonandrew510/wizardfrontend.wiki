@@ -4,11 +4,22 @@
 We have an agreement, which we will discuss with allof our business partners and review throughout the year
 </div>
 
+
+
+
+
 <ol>
+
+<style>
+li{
+    margin: 10px 0;
+}
+</style>
 
 <li>
 We will conduct a confidential needs analysis (Database) to gain a complete understanding of your business, your market and your stated objectives. 
 </li>
+
 <li>  
 You will be supplied with a customized Summary of Conclusions and Recommendations (SCR) that is tailored to help you achieve your business goals. 
 </li>
