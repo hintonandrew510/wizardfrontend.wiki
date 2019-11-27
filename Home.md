@@ -66,6 +66,8 @@ http://97.74.232.85:8080/webmarket-0.0.1/index.html
 
 http://97.74.232.85:8080/scr/index.html (user = test@aol.com password = t) 
 
+www.guldresourcewizard.com:8080/scr/index.html (user = test@aol.com password = t) 
+
 ***
 Naming conventions
 1. Use the XAML  to find the name of the page. The page name will be used for the package name. The package name is lower case. The package is prefix src/main/java web.page The page name is the prefix for the controller and model.
