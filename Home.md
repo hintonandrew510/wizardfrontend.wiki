@@ -22,6 +22,10 @@ To stop Apache:
 1. sudo systemctl stop httpd
 
 ***
+* show logs
+* tail -n 40 /opt/tomcat/logs/catalina.out
+
+***
 The following method is the most effective way to force git pull:
 
 
