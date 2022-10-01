@@ -1,5 +1,6 @@
 ***
-cron jobs /etc/cron.daily
+cron jobs /etc/cron.daily database 
+/home/wizard
 
 # # Server
  Godaddy server - wizard - 
