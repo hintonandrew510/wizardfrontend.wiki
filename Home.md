@@ -2,6 +2,9 @@
 cron jobs /etc/cron.daily database 
 /home/wizard
 
+start database server 
+sudo systemctl start mariadb.service
+
 # # Server
  Godaddy server - wizard - 
  user wizard
