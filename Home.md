@@ -97,9 +97,11 @@ Naming conventions
 5. deploy
 6. sudo cp /home/wizard/ProductLicense.war /opt/tomcat/webapps/ProductLicense.war 
 7. stop
-8. sudo systemctl stop tomcat8
-9. sudo systemctl start tomcat8
-10. sudo systemctl status tomcat8
+8. sudo systemctl stop tomcat9
+9. sudo systemctl start tomcat9
+10. sudo systemctl status tomcat9
+
+tomcat batman123#
 
 
 
