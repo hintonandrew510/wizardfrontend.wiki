@@ -1,3 +1,6 @@
+Google cloud mysql database
+https://console.cloud.google.com/sql/instances/wizard/connections/networking?project=notional-access-370914
+google account hintonandrew510@gmail.com
 ***
 cron jobs /etc/cron.daily database 
 /home/wizard
