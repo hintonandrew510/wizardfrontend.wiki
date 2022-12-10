@@ -4,6 +4,7 @@ Google cloud mysql database
 
 *test database connect nc -z -w1 35.184.42.189 3306
 *echo X | telnet -e X 35.184.42.189 3306
+*mysql -u license -h 35.184.42.189 -p license
 ***
 cron jobs /etc/cron.daily database 
 /home/wizard
