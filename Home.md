@@ -7,6 +7,8 @@ cron jobs /etc/cron.daily database
 
 start database server 
 sudo systemctl start mariadb.service
+sudo systemctl stop mariadb.service
+sudo systemctl status mariadb.service
 
 # # Server
  Godaddy server - wizard - 
