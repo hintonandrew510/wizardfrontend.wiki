@@ -3,6 +3,7 @@ Google cloud mysql database
 *google account hintonandrew510@gmail.com
 
 *test database connect nc -z -w1 35.184.42.189 3306
+*echo X | telnet -e X 35.184.42.189 3306
 ***
 cron jobs /etc/cron.daily database 
 /home/wizard
