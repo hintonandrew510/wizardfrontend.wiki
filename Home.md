@@ -88,14 +88,21 @@ http://97.74.232.85:8080/webmarket-0.0.1/index.html
 
 http://97.74.232.85:8080/scr/index.html (user = test@aol.com password = t) 
 
-www.guldresourcewizard.com:8080/scr/index.html (user = test@aol.com password = t) 
+https://www.guldresourcewizard.com:8443/scr/index.html (user = test@aol.com password = t) 
 
 ***
 create keystore
 1. Guld Resource Group and System
 2. keytool -genkey -alias guldresourcewizard -keyalg RSA -keystore guldresourcewizard.keystore
-3. 
-1. Use the XAML  to find the name of the page. The page name will be used for the package name. The package name is lower case. The package is prefix src/main/java web.page The page name is the prefix for the controller and model.
+3. keytool -certreq -keyalg RSA -alias guldresourcewizard -file guldresourcewizard.csr -keystore guldresourcewizard.keystore 
+4.
+<Connector port="8443" protocol="HTTP/1.1" SSLEnabled="true"
+               maxThreads="150" scheme="https" secure="true"
+               keystoreFile="/opt/tomcat9/conf/guldresourcewizard.keystore" keystorePass="123456"
+               clientAuth="false" sslProtocol="TLS" sslVerifyClient="optional"
+               sslEnabledProtocols="TLSv1.2,TLSv1.1,SSLv2Hello"/>
+
+Enter keystore password:  1. Use the XAML  to find the name of the page. The page name will be used for the package name. The package name is lower case. The package is prefix src/main/java web.page The page name is the prefix for the controller and model.
 2. The model and controller will be placed in the package folder.
 3. The  html page will be placed in the template  page folder.
 4. For example, wizardfrontend/Docs/xmlscreens/1_PresentedToPage.xaml the html page name is PresentedToPage,
