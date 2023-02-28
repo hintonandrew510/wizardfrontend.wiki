@@ -4,6 +4,7 @@ AVNS_mOUXndVvrMMxFzVCCPH
 select address, emailaddress,start_date,end_date from contact where address = 'tfinley@dbcradio.com';
 *****
 ALTER TABLE contact MODIFY start_date TIMESTAMP;
+ALTER TABLE contact Modify column start_date varchar(10);  
 *****
 Google server user 21243086  password Wizardfix1
 ****
