@@ -1,3 +1,6 @@
+mysql --host=db-mysql-nyc1-75629-do-user-13210603-0.b.db.ondigitalocean.com --user=license --password license
+AVNS_mOUXndVvrMMxFzVCCPH
+*****
 mysql -h 35.184.42.189 -u license -p license license
 *****
 Google server user 21243086  password Wizardfix1
