@@ -1,7 +1,9 @@
 mysql --host=db-mysql-nyc1-75629-do-user-13210603-0.b.db.ondigitalocean.com --user=license --port=25060 --password=AVNS_mOUXndVvrMMxFzVCCPH license
 AVNS_mOUXndVvrMMxFzVCCPH
 *****
-mysql -h 35.184.42.189 -u license -p license license
+select address, emailaddress,start_date,end_date from contact where address = 'tfinley@dbcradio.com';
+*****
+ALTER TABLE contact MODIFY start_date TIMESTAMP;
 *****
 Google server user 21243086  password Wizardfix1
 ****
