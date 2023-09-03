@@ -1,5 +1,8 @@
 mysql --host=db-mysql-nyc1-75629-do-user-13210603-0.b.db.ondigitalocean.com --user=license --port=25060 --password=AVNS_mOUXndVvrMMxFzVCCPH license
 *****
+mysqldump --host=db-mysql-nyc1-75629-do-user-13210603-0.b.db.ondigitalocean.com --user=license --port=25060 --password=AVNS_mOUXndVvrMMxFzVCCPH license > database_name.sql
+
+*****
 select address, emailaddress,start_date,end_date from contact where address = 'tfinley@dbcradio.com';
 *****
 ALTER TABLE contact MODIFY start_date TIMESTAMP;
