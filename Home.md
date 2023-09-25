@@ -1,3 +1,5 @@
+https://devspaces.apps.sandbox-m3.1530.p1.openshiftapps.com/andrewalexanderhinto/wizardfrontend/3100/
+*********
 mysql --host=db-mysql-nyc1-75629-do-user-13210603-0.b.db.ondigitalocean.com --user=license --port=25060 --password=AVNS_mOUXndVvrMMxFzVCCPH license
 *****
 mysqldump --host=db-mysql-nyc1-75629-do-user-13210603-0.b.db.ondigitalocean.com --user=license --port=25060 --password=AVNS_mOUXndVvrMMxFzVCCPH license > database_name.sql
@@ -65,8 +67,7 @@ The following method is the most effective way to force git pull:
 * git reset --hard origin/master
 ***
 
-ProxyPass /ProductLicense http://guldresourcewizard.com:8080/ProductLicense/
-ProxyPassReverse /ProductLicense http://guldresourcewizard.com:8080/ProductLicense/
+
 
 ***
 ftp://97.74.232.85 wizard Superman123#
@@ -123,7 +124,7 @@ Enter keystore password:  1. Use the XAML  to find the name of the page. The pag
 7. package name is web/page/presentedtopage/ **lower case** and 
 8. html page name is PresentedToPage.html in the template/page folder
 ***
-1. sudo systemctl status tomcat8
+1. sudo systemctl status tomcat9
 2. CATALINA_HOME="/usr/share/tomcat"
 3. backup war
 4. sudo cp /opt/tomcat/webapps/ProductLicense.war /home/wizard/backup/ProductLicense.war
@@ -139,13 +140,6 @@ tomcat batman123#
 
 
 ALTER TABLE `license`.`contact` 
-DROP COLUMN `emailaddress`;
-
-update q
-set q.emailaddress = a.address
-from `license`.`contact` q
-inner join `license`.`contact` a
-on q.contact_id = a.contact_id
 
 CREATE TRIGGER testref BEFORE INSERT ON test1
   FOR EACH ROW BEGIN
