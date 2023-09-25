@@ -1,5 +1,7 @@
 https://devspaces.apps.sandbox-m3.1530.p1.openshiftapps.com/andrewalexanderhinto/wizardfrontend/3100/
 *****
+apache-tomcat-9.0.80
+*****
 mysql --host=db-mysql-nyc1-75629-do-user-13210603-0.b.db.ondigitalocean.com --user=license --port=25060 --password=AVNS_mOUXndVvrMMxFzVCCPH license
 *****
 mysqldump --host=db-mysql-nyc1-75629-do-user-13210603-0.b.db.ondigitalocean.com --user=license --port=25060 --password=AVNS_mOUXndVvrMMxFzVCCPH license > database_name.sql
