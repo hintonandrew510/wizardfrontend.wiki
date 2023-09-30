@@ -107,9 +107,11 @@ https://www.guldresourcewizard.com:8443/scr/index.html (user = test@aol.com pass
 
 ***
 create keystore
-1. Guld Resource Group and System
-keytool -genkey -alias tomcat -keyalg RSA -keystore <your_keystore_filename>
-keytool -genkey -alias tomcat -keyalg RSA  -keystore /path/to/my/keystore
+1. Guld Resource Group and System  changeit password
+
+1.1 keytool -genkey -alias guldresourcewizard -keyalg RSA  -keystore /opt/cert/guldresourcewizard.keystore
+1.2 sudo keytool -certreq -keyalg RSA -alias guldresourcewizard -file guldresourcewizard.csr -keystore /opt/cert/guldresourcewizard.keystore
+
 2. keytool -genkey -alias guldresourcewizard -keyalg RSA -keystore guldresourcewizard.keystore
 3. keytool -certreq -keyalg RSA -alias guldresourcewizard -file guldresourcewizard.csr -keystore guldresourcewizard.keystore 
 4./opt/cert/guldresourcewizard.keystore
@@ -125,6 +127,36 @@ keytool -genkey -alias tomcat -keyalg RSA  -keystore /path/to/my/keystore
            sslImplementationName="org.apache.tomcat.util.net.jsse.JSSEImplementation"
            port="8443" .../>
 
+<!-- Define an SSL Coyote HTTP/1.1 Connector on port 8443 -->
+<Connector
+           protocol="org.apache.coyote.http11.Http11NioProtocol"
+           port="8443" maxThreads="200"
+           maxParameterCount="1000"
+           scheme="https" secure="true" SSLEnabled="true"
+           keystoreFile="/opt/cert/guldresourcewizard.keystore"" keystorePass="changeit"
+           clientAuth="false" sslProtocol="TLS"/>
+
+
+
+<!-- Define an HTTP/1.1 Connector on port 443, JSSE NIO implementation -->
+<Connector protocol="org.apache.coyote.http11.Http11NioProtocol"
+           sslImplementationName="org.apache.tomcat.util.net.jsse.JSSEImplementation"
+           port="443" .../>
+
+<!-- Define an HTTP/1.1 Connector on port 443, JSSE NIO2 implementation -->
+<Connector protocol="org.apache.coyote.http11.Http11Nio2Protocol"
+           sslImplementationName="org.apache.tomcat.util.net.jsse.JSSEImplementation"
+           port="443" .../>
+
+<!-- Define an SSL Coyote HTTP/1.1 Connector on port 443 -->
+<Connector
+           protocol="org.apache.coyote.http11.Http11NioProtocol"
+           port="443" maxThreads="200"
+           maxParameterCount="1000"
+           scheme="https" secure="true" SSLEnabled="true"
+           keystoreFile="/opt/cert/guldresourcewizard.keystore"" keystorePass="changeit"
+           clientAuth="false" sslProtocol="TLS"/>
+
 
 
 <Connector port="8443" protocol="HTTP/1.1" SSLEnabled="true"
@@ -133,16 +165,9 @@ keytool -genkey -alias tomcat -keyalg RSA  -keystore /path/to/my/keystore
                clientAuth="false" sslProtocol="TLS" sslVerifyClient="optional"
                sslEnabledProtocols="TLSv1.2,TLSv1.1,SSLv2Hello"/>
 
-Enter keystore password:  
+Enter keystore password:  changeit
 
-1. Use the XAML  to find the name of the page. The page name will be used for the package name. The package name is lower case. The package is prefix src/main/java web.page The page name is the prefix for the controller and model.
-2. The model and controller will be placed in the package folder.
-3. The  html page will be placed in the template  page folder.
-4. For example, wizardfrontend/Docs/xmlscreens/1_PresentedToPage.xaml the html page name is PresentedToPage,
-5. the controller name in PresentedToPageController, and 
-6. model name is PresentedToPageModel, and 
-7. package name is web/page/presentedtopage/ **lower case** and 
-8. html page name is PresentedToPage.html in the template/page folder
+
 ***
 1. sudo systemctl status tomcat9
 2. CATALINA_HOME="/usr/share/tomcat"
