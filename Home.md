@@ -105,6 +105,8 @@ http://97.74.232.85:8080/scr/index.html (user = test@aol.com password = t)
 
 https://www.guldresourcewizard.com:8443/scr/index.html (user = test@aol.com password = t) 
 
+http://www.guldresourcewizard.com:8080/scr/index.html (user = test@aol.com password = t) 
+
 ***
 create keystore
 1. Guld Resource Group and System  changeit password
