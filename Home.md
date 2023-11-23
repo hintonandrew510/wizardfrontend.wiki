@@ -108,7 +108,8 @@ https://www.guldresourcewizard.com:8443/scr/index.html (user = test@aol.com pass
 http://www.guldresourcewizard.com:8080/scr/index.html (user = test@aol.com password = t) 
 
 ***
-create keystore
+SSL port 443 create keystore
+https://www.haproxy.org/
 
 
 
