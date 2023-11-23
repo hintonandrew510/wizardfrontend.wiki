@@ -115,9 +115,9 @@ create keystore
 
 Enter keystore password:  changeit
 
-1. keytool -keysize 2048 -genkey -alias tomcat -keyalg RSA -keystore
-    tomcat.keystore
-2.keytool -genkey -alias tomcatCert -keyalg RSA -keystore tomcat.keystore
+1. keytool -keysize 2048 -genkey -alias tomcat -keyalg RSA -keystore tomcat.keystore
+2. keytool -genkey -alias tomcatCert -keyalg RSA -keystore tomcat.keystore
+3. keytool -certreq -alias tomcat -file csr.txt -keystore tomcat.keystore -storepass pa$$word
 
 
 ***
