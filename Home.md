@@ -114,10 +114,15 @@ create keystore
 
 
 Enter keystore password:  changeit
+https://stackoverflow.com/questions/44468553/godaddy-ssl-certificate-installation-in-tomcat-no-certificate-matches-private
 
 1. keytool -keysize 2048 -genkey -alias tomcat -keyalg RSA -keystore tomcat.keystore
 2. keytool -genkey -alias tomcatCert -keyalg RSA -keystore tomcat.keystore
 3. keytool -certreq -alias tomcat -file csr.txt -keystore tomcat.keystore -storepass pa$$word
+4. cat mydomain.crt gd_bundle-g2-g1.crt > combinedcerts
+5. keytool -importkeystore -srckeystore tomcat.keystore -destkeystore tomcatkey.p12 -deststoretype PKCS12 -storepass pa$$word
+6. openssl pkcs12 -in tomcatkey.p12 -out tomcatkey.pem -nodes
+7, openssl pkcs12 -export -chain -CAfile gd_bundle-g2-g1.crt -in combinedcerts -inkey tomcatkey.pem -out new.tomcat.keystore -name tomcat -passout pass:pa$$word
 
 
 ***
