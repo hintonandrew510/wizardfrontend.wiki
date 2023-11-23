@@ -109,65 +109,15 @@ http://www.guldresourcewizard.com:8080/scr/index.html (user = test@aol.com passw
 
 ***
 create keystore
-1. Guld Resource Group and System  changeit password
-
-1.1 keytool -genkey -alias guldresourcewizard -keyalg RSA  -keystore /opt/cert/guldresourcewizard.keystore
-1.2 sudo keytool -certreq -keyalg RSA -alias guldresourcewizard -file guldresourcewizard.csr -keystore /opt/cert/guldresourcewizard.keystore
-
-2. keytool -genkey -alias guldresourcewizard -keyalg RSA -keystore guldresourcewizard.keystore
-3. keytool -certreq -keyalg RSA -alias guldresourcewizard -file guldresourcewizard.csr -keystore guldresourcewizard.keystore 
-4./opt/cert/guldresourcewizard.keystore
-
-
-<!-- Define an HTTP/1.1 Connector on port 8443, JSSE NIO implementation -->
-<Connector protocol="org.apache.coyote.http11.Http11NioProtocol"
-           sslImplementationName="org.apache.tomcat.util.net.jsse.JSSEImplementation"
-           port="8443" .../>
-
-<!-- Define an HTTP/1.1 Connector on port 8443, JSSE NIO2 implementation -->
-<Connector protocol="org.apache.coyote.http11.Http11Nio2Protocol"
-           sslImplementationName="org.apache.tomcat.util.net.jsse.JSSEImplementation"
-           port="8443" .../>
-
-<!-- Define an SSL Coyote HTTP/1.1 Connector on port 8443 -->
-<Connector
-           protocol="org.apache.coyote.http11.Http11NioProtocol"
-           port="8443" maxThreads="200"
-           maxParameterCount="1000"
-           scheme="https" secure="true" SSLEnabled="true"
-           keystoreFile="/opt/cert/guldresourcewizard.keystore"" keystorePass="changeit"
-           clientAuth="false" sslProtocol="TLS"/>
 
 
 
-<!-- Define an HTTP/1.1 Connector on port 443, JSSE NIO implementation -->
-<Connector protocol="org.apache.coyote.http11.Http11NioProtocol"
-           sslImplementationName="org.apache.tomcat.util.net.jsse.JSSEImplementation"
-           port="443" .../>
-
-<!-- Define an HTTP/1.1 Connector on port 443, JSSE NIO2 implementation -->
-<Connector protocol="org.apache.coyote.http11.Http11Nio2Protocol"
-           sslImplementationName="org.apache.tomcat.util.net.jsse.JSSEImplementation"
-           port="443" .../>
-
-<!-- Define an SSL Coyote HTTP/1.1 Connector on port 443 -->
-<Connector
-           protocol="org.apache.coyote.http11.Http11NioProtocol"
-           port="443" maxThreads="200"
-           maxParameterCount="1000"
-           scheme="https" secure="true" SSLEnabled="true"
-           keystoreFile="/opt/cert/guldresourcewizard.keystore"" keystorePass="changeit"
-           clientAuth="false" sslProtocol="TLS"/>
-
-
-
-<Connector port="8443" protocol="HTTP/1.1" SSLEnabled="true"
-               maxThreads="150" scheme="https" secure="true"
-               keystoreFile="/opt/tomcat9/conf/guldresourcewizard.keystore" keystorePass="123456"
-               clientAuth="false" sslProtocol="TLS" sslVerifyClient="optional"
-               sslEnabledProtocols="TLSv1.2,TLSv1.1,SSLv2Hello"/>
 
 Enter keystore password:  changeit
+
+1. keytool -keysize 2048 -genkey -alias tomcat -keyalg RSA -keystore
+    tomcat.keystore
+2.keytool -genkey -alias tomcatCert -keyalg RSA -keystore tomcat.keystore
 
 
 ***
