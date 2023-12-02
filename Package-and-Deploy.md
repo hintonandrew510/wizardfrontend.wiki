@@ -9,3 +9,12 @@ sudo cp /home/wizard/backup/scrs.war /opt/tomcat/webapps/scr.war
 
 
 wizard:Superman123#@97.74.232.85
+
+
+compile
+sudo javac -cp "/home/aah/WEB-INF/lib/*:/home/aah/WEB-INF/classes" GoogleVerificationController.java 
+
+war
+cd /to/your/folder/location
+jar -cvf my_web_app.war *
+jar -cvf my_web_app.war *
