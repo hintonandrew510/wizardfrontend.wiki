@@ -20,5 +20,5 @@ compile
 
 war
 1. cd /to/your/folder/location
-2. jar -cvf my_web_app.war *
-jar -cvf my_web_app.war *
+2. sudo jar -cvf scr.war *
+3. sudo cp scr.war /opt/apache-tomcat-9.0.80/webapps/
