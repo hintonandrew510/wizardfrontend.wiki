@@ -1,0 +1,1 @@
+top -n1 | grep -i "used," ; free -t -m
