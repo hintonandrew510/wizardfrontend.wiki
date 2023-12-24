@@ -9,3 +9,6 @@
 
 <a href="https://youtu.be/HsUSxhmcpIk"> Video for  Google Slide verification </a>
 
+<a href="https://console.cloud.google.com/apis/credentials/consent?authuser=2&project=wizard-295315">  Google Project  </a>
+
+<p>Wizard wizard (wwizard241@gmail.com) is the google account </p>
