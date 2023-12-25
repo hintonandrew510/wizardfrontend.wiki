@@ -17,6 +17,8 @@ wizard:Superman123#@97.74.232.85
 ***
 compile
 1. sudo javac -cp "/home/aah/WEB-INF/lib/*:/home/aah/WEB-INF/classes" GoogleVerificationController.java 
+1.1 sudo javac -cp "/home/aah/WEB-INF/lib/*:/home/aah/WEB-INF/classes" GoogleSlideController.java
+1.2 sudo cp *.class  /home/aah/WEB-INF/classes/web/google/slide
 2. sudo cp GoogleVerificationController.class  /home/aah/WEB-INF/classes/web/google/slide
 ***
 war
