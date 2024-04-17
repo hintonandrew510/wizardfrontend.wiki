@@ -4,6 +4,7 @@ How to list running services
 
 Stop a service
 * sudo systemctl stop tomcat9
+*  sudo systemctl  status haproxy
 
 Disable a service 
 * sudo systemctl disable sendmail
