@@ -12,7 +12,7 @@ select address, emailaddress,start_date,end_date from contact where address = 't
 ALTER TABLE contact MODIFY start_date TIMESTAMP;
 ALTER TABLE contact Modify column start_date varchar(10);  
 *****
-Google server user 21243086  password Wizardfix1
+Google server user 21243086  password Wizardfix2024!$
 ****
 https://uptimerobot.com/dashboard#newMonitor hintonandrew510@gmail ahinton321
 ***
