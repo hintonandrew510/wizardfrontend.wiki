@@ -10,11 +10,11 @@ Disable a service
 * sudo systemctl disable sendmail
 
 
-1. Stop Firewalld
+* Stop Firewalld
 To temporarily stop the firewall, run the command sudo systemctl stop firewalld. 
-2. Disable Firewalld
+* Disable Firewalld
 To permanently disable the firewall, run the command sudo systemctl disable firewalld. 
-3. Check Firewalld Status
+* Check Firewalld Status
 To verify the status of the firewall, run the command sudo systemctl status firewalld. The output should state that the service is inactive. 
-4. Mask Firewalld
+* Mask Firewalld
 To prevent other services from activating the firewall, run the command sudo systemctl mask --now firewalld. 
