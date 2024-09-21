@@ -18,3 +18,5 @@ To permanently disable the firewall, run the command sudo systemctl disable fire
 To verify the status of the firewall, run the command sudo systemctl status firewalld. The output should state that the service is inactive. 
 * Mask Firewalld
 To prevent other services from activating the firewall, run the command sudo systemctl mask --now firewalld. 
+
+*netstat -antl | grep 443
