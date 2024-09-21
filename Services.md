@@ -20,3 +20,4 @@ To verify the status of the firewall, run the command sudo systemctl status fire
 To prevent other services from activating the firewall, run the command sudo systemctl mask --now firewalld. 
 
 *netstat -antl | grep 443
+*sudo journalctl -xe. view  service errpr
