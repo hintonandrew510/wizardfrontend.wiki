@@ -8,6 +8,8 @@
 
 * keytool -keysize 2048 -genkey -alias tomcat -keyalg RSA -keystore tomcat.keystore(YYYY)
 
+*Merge certs into one file
+
 keytool -genkey -alias tomcatCert -keyalg RSA -keystore tomcat.keystore
 keytool -certreq -alias tomcat -file csr.txt -keystore tomcat.keystore -storepass pa$$word
 cat mydomain.crt gd_bundle-g2-g1.crt > combinedcerts
