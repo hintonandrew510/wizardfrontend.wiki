@@ -2,7 +2,15 @@
 
 * Michael sent email to download new certification
 
-* Download  GoDaddy Tomcat zip contents to server
+* Download  GoDaddy Tomcat zip contents to server to new server folder name like 2025SSL
+
+* keytool -keysize 2048 -genkey -alias tomcat -keyalg RSA -keystore tomcat.keystore(YYYY)
+
+keytool -genkey -alias tomcatCert -keyalg RSA -keystore tomcat.keystore
+keytool -certreq -alias tomcat -file csr.txt -keystore tomcat.keystore -storepass pa$$word
+cat mydomain.crt gd_bundle-g2-g1.crt > combinedcerts
+keytool -importkeystore -srckeystore tomcat.keystore -destkeystore tomcatkey.p12 -deststoretype PKCS12 -storepass pa$$word
+openssl pkcs12 -in tomcatkey.p12 -out tomcatkey.pem -nodes 7, openssl pkcs12 -export -chain -CAfile gd_bundle-g2-g1.crt -in combinedcerts -inkey tomcatkey.pem -out new.tomcat.keystore -name tomcat -passout pass:pa$$word
 
 
 
