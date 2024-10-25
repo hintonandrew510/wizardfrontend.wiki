@@ -1,8 +1,8 @@
 # Following these steps
 
-* Michael send email to download new certification
+* Michael sent email to download new certification
 
-* Download Tomcat zip contents to server
+* Download  GoDaddy Tomcat zip contents to server
 
 
 
