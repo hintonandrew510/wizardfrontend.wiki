@@ -4,7 +4,7 @@
 
 * Download  GoDaddy Tomcat zip contents to server to new server folder name like 2025SSL
 
-* Certificate Signing Request is part of the Tomcat.zip file for example fff23c14109f461b.crt 
+* Certificate Signing Request file is part of the Tomcat.zip file for example fff23c14109f461b.crt 
 
 * keytool -keysize 2048 -genkey -alias tomcat -keyalg RSA -keystore tomcat.keystore(YYYY)
 
