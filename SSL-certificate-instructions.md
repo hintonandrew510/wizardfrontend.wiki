@@ -12,7 +12,7 @@
 * **keytool -genkey -alias tomcatCert -keyalg RSA -keystore tomcat.keystore(YYYY)**
 
 * Merge certs into one file
-* **cat mydomain.crt gd_bundle-g2-g1.crt > combinedcerts**
+* **cat fd423c14109f461b.crt gd_bundle-g2-g1.crt > combinedcerts**
 * Create P12 keystore
 * **keytool -importkeystore -srckeystore tomcat.keystore(yyyy) -destkeystore tomcatkey.p12 -deststoretype PKCS12 -storepass changeit**
 * Generate PEM
