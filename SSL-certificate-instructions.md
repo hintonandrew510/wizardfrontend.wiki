@@ -6,7 +6,7 @@
 
 * Certificate Signing Request file is part of the Tomcat.zip file for example fff23c14109f461b.crt 
 * Generate the Tomcat KeyStore
-* **keytool -keysize 2048 -genkey -alias tomcat -keyalg RSA -keystore tomcat.keystore(YYYY)**
+* **keytool -keysize 2048 -genkey -alias tomcat -keyalg RSA -keystore tomcat.keystore2024**
 * This step creates the keystore file all right, but more importantly it creates the keypair, of type RSA.
 * Generate the Certificate KeyStore
 * **keytool -genkey -alias tomcatCert -keyalg RSA -keystore tomcat.keystore2024**
