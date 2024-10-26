@@ -15,13 +15,12 @@
 * **cat mydomain.crt gd_bundle-g2-g1.crt > combinedcerts**
 * Create P12 keystore
 * **keytool -importkeystore -srckeystore tomcat.keystore(yyyy) -destkeystore tomcatkey.p12 -deststoretype PKCS12 -storepass changeit**
+* Generate PEM
+* **openssl pkcs12 -in tomcatkey.p12 -out tomcatkey.pem -nodes**
 * Exporting remaining CRT files to keystore...
+* **openssl pkcs12 -export -chain -CAfile gd_bundle-g2-g1.crt -in combinedcerts -inkey tomcatkey.pem -out new.tomcat.keystore -name tomcat -passout pass:changeit**
 
-keytool -genkey -alias tomcatCert -keyalg RSA -keystore tomcat.keystore
-keytool -certreq -alias tomcat -file csr.txt -keystore tomcat.keystore -storepass pa$$word
-cat mydomain.crt gd_bundle-g2-g1.crt > combinedcerts
-keytool -importkeystore -srckeystore tomcat.keystore -destkeystore tomcatkey.p12 -deststoretype PKCS12 -storepass pa$$word
-openssl pkcs12 -in tomcatkey.p12 -out tomcatkey.pem -nodes 7, openssl pkcs12 -export -chain -CAfile gd_bundle-g2-g1.crt -in combinedcerts -inkey tomcatkey.pem -out new.tomcat.keystore -name tomcat -passout pass:pa$$word
+
 
 
 
