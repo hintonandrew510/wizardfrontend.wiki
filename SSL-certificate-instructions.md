@@ -19,6 +19,16 @@
 * **openssl pkcs12 -in tomcatkey.p12 -out tomcatkey.pem -nodes**
 * Exporting remaining CRT files to keystore...
 * **openssl pkcs12 -export -chain -CAfile gd_bundle-g2-g1.crt -in combinedcerts -inkey tomcatkey.pem -out new.tomcat.keystore -name tomcat -passout pass:changeit**
+* find tomcat9 folder
+* **sudo systemctl status tomcat9**
+* **cd /opt/apache-tomcat-9.0.80/conf**
+* make backup of server.xml
+* **cp server.xml server.xml26oct2024**
+* edit serverl.xml
+* **nano server.xml**
+* find **Certificate certificateKeystoreFile="conf/new.tomcat.keystore"type="RSA"**
+
+
 
 
 
