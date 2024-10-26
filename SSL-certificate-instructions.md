@@ -5,6 +5,7 @@
 * Download  GoDaddy Tomcat zip contents to server to new server folder name like 2025SSL
 
 * Certificate Signing Request file is part of the Tomcat.zip file for example fff23c14109f461b.crt 
+*  **key store passwword = changeit**
 * Generate the Tomcat KeyStore
 * **keytool -keysize 2048 -genkey -alias tomcat -keyalg RSA -keystore tomcat.keystore2024**
 * This step creates the keystore file all right, but more importantly it creates the keypair, of type RSA.
