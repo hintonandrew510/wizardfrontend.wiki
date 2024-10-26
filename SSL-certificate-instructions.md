@@ -37,7 +37,10 @@
 * **nano server.xml**
 * find **Certificate certificateKeystoreFile="conf/new.tomcat.keystore"type="RSA"**
 
+*keytool -import -alias tomcat -file combinedcerts -keypass keypass -keystore keystore2024.jks -storepass changeit
+*cp keystore2024.jks /opt/apache-tomcat-9.0.80/conf
 
+ keystore2024.jks
 
 
 
