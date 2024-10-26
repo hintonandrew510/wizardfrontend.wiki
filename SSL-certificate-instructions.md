@@ -20,6 +20,12 @@
 * **openssl pkcs12 -in tomcatkey.p12 -out tomcatkey.pem -nodes**
 * Exporting remaining CRT files to keystore...
 * **openssl pkcs12 -export -chain -CAfile gd_bundle-g2-g1.crt -in combinedcerts -inkey tomcatkey.pem -out new.tomcat.keystore -name tomcat -passout pass:changeit**
+* ignore this error
+* **And in this last step I'm getting the following error: "No certificate matches private key"**
+*You can run the following command to list the content of your keystore file (and alias name):
+* **keytool -v -list -keystore new.tomcat.keystore
+
+
 * find tomcat9 folder
 * **sudo systemctl status tomcat9**
 * **cd /opt/apache-tomcat-9.0.80/conf**
