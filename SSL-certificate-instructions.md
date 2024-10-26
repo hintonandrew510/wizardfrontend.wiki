@@ -15,6 +15,7 @@
 * **cat mydomain.crt gd_bundle-g2-g1.crt > combinedcerts**
 * Create P12 keystore
 * **keytool -importkeystore -srckeystore tomcat.keystore(yyyy) -destkeystore tomcatkey.p12 -deststoretype PKCS12 -storepass changeit**
+* open command
 
 keytool -genkey -alias tomcatCert -keyalg RSA -keystore tomcat.keystore
 keytool -certreq -alias tomcat -file csr.txt -keystore tomcat.keystore -storepass pa$$word
