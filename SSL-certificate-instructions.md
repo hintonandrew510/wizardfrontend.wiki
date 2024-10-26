@@ -25,6 +25,8 @@
 * **cd /opt/apache-tomcat-9.0.80/conf**
 * make backup of server.xml
 * **cp server.xml server.xml26oct2024**
+* make backup of new.tomcat.keystore
+* **cp new.tomcat.keystore new.tomcat.keystoreoct2024**
 * edit serverl.xml
 * **nano server.xml**
 * find **Certificate certificateKeystoreFile="conf/new.tomcat.keystore"type="RSA"**
