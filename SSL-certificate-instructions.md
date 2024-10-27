@@ -48,6 +48,12 @@
 * keytool -import -alias tomcat -file allcombinedcerts -keypass keypass -keystore keystore2024.jks -storepass changeit
 
 
+* keytool -import -alias root -keystore new.tomcat.keystore -trustcacerts -file gd_bundle-g2-g1.crt -storepass changeit
+
+* keytool -import -alias tomcat -keystore new.tomcat.keystore -trustcacerts -file fd423c14109f461b.crt -storepass changeit
+
+
+
 
 
 
