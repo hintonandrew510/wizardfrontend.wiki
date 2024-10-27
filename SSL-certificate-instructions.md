@@ -37,10 +37,14 @@
 * **nano server.xml**
 * find **Certificate certificateKeystoreFile="conf/new.tomcat.keystore"type="RSA"**
 
-*keytool -import -alias tomcat -file combinedcerts -keypass keypass -keystore keystore2024.jks -storepass changeit
-*cp keystore2024.jks /opt/apache-tomcat-9.0.80/conf
+* keytool -import -alias tomcat -file combinedcerts -keypass keypass -keystore keystore2024.jks -storepass changeit
+* cp keystore2024.jks /opt/apache-tomcat-9.0.80/conf
 
- keystore2024.jks
+* openssl x509 -outform der -in fd423c14109f461b.pem -out fd423c14109f461b.der
+* openssl x509 -outform der -in gdig2.crt.pem -out gdig2.crt.der
+* keytool -import -alias tomcat -keystore keystore2024.jks -file certificate.der
+
+* cat fd423c14109f461b.crt gd_bundle-g2-g1.crt certificate.der gdig2.crt.der> allcombinedcerts
 
 
 
