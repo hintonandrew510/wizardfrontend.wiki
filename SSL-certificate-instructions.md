@@ -45,6 +45,7 @@
 * keytool -import -alias tomcat -keystore keystore2024.jks -file certificate.der
 
 * cat fd423c14109f461b.crt gd_bundle-g2-g1.crt certificate.der gdig2.crt.der> allcombinedcerts
+* keytool -import -alias tomcat -file allcombinedcerts -keypass keypass -keystore keystore2024.jks -storepass changeit
 
 
 
