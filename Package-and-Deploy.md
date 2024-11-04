@@ -25,3 +25,6 @@ war
 1. cd /to/your/folder/location
 2. sudo jar -cvf scr.war *
 3. sudo cp scr.war /opt/apache-tomcat-9.0.80/webapps/
+
+Command to unzip/explode the war file
+jar -xvf test.war
