@@ -27,4 +27,7 @@ war
 3. sudo cp scr.war /opt/apache-tomcat-9.0.80/webapps/
 ***
 Command to unzip/explode the war file
-1. jar -xvf test.war
+1. cd deploy folder
+2. delete all contain sudo rm *.*
+3. sudo cp  /opt/apache-tomcat-9.0.80/webapps/scr.war
+4. jar -xvf test.war
