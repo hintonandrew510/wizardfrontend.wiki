@@ -6,6 +6,9 @@ javac -cp "/home/aah/WEB-INF/lib/*:/home/aah/WEB-INF/classes" GoogleVerification
    
    * List of contacts
            * List of agents
+                  * list of wizards
+                           * list of wizarddata
+
 
 
 
