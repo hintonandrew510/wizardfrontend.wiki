@@ -1,7 +1,8 @@
 1. Open terminal to scr . 
 2. mvn clean install -DskipTests
 3. upload war to server
-4. ftp://97.74.232.85 wizard Superman123#
+4. ftp://wizard@97.74.232.85 Superman123#
+#4. ftp://97.74.232.85 wizard Superman123#
 5. ssh wizard@97.74.232.85  Superman123#
 6. Deploy sudo cp /home/wizard/scrs.war /opt/tomcat/webapps/scr.war
 
