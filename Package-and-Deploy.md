@@ -31,4 +31,6 @@ Command to unzip/explode the war file
 1. cd deploy folder
 2. delete all contain sudo rm *.*
 3. sudo cp  /opt/apache-tomcat-9.0.80/webapps/scr.war .
+3.1 sudo cp  /opt/apache-tomcat-9.0.80/webapps/ProductLicense.war ProductLicense.warbak
+3.2 sudo cp  ProductLicense.war  /opt/apache-tomcat-9.0.80/webapps/.
 4. sudo jar xf scr.war 
