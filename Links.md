@@ -1,6 +1,6 @@
 <a href="http://97.74.232.85/log.html"> Application  Logs </a>
 
-<a href="https://www.guldresourcewizard.com//ProductLicense/"> Product License </a>
+<a href="https://www.guldresourcewizard.com//license/"> Product License </a>
 
 <a href="https://www.guldresourcewizard.com/webmarket-0.0.1/index.html"> Maintain Agents </a>
 
