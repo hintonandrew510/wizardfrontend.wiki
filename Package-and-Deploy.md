@@ -33,4 +33,4 @@ Command to unzip/explode the war file
 3. sudo cp  /opt/apache-tomcat-9.0.80/webapps/scr.war .
 3.1 sudo cp  /opt/apache-tomcat-9.0.80/webapps/ProductLicense.war ProductLicense.warbak
 3.2 sudo cp  ProductLicense.war  /opt/apache-tomcat-9.0.80/webapps/.
-4. sudo jar xf scr.war 
+4. sudo jar -xvf scr.war 
