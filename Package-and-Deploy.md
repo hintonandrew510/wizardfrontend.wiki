@@ -25,7 +25,7 @@ compile
 war
 1. cd /to/your/folder/location
 2. sudo jar -cvf scr.war *
-3. sudo cp scr.war /opt/apache-tomcat-9.0.80/webapps/
+3. sudo cp scr.war /opt/apache-tomcat-10.1.44/webapps/
 ***
 Command to unzip/explode the war file
 1. cd deploy folder
