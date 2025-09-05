@@ -57,7 +57,7 @@ To stop Apache:
 
 ***
 * show logs
-* tail -n 40 /opt/tomcat/logs/catalina.out
+* tail -n 100 /opt/apache-tomcat-10.1.44/logs/catalina.out
 
 ***
 The following method is the most effective way to force git pull:
