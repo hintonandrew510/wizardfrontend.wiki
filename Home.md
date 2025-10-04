@@ -82,7 +82,6 @@ password = password
 
 ssh wizard@97.74.232.85
 
-https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-with-apache-on-a-centos-7-server
 
 https://www.rosehosting.com/blog/how-to-install-an-ftp-server-on-centos-7/
 
@@ -127,16 +126,16 @@ https://stackoverflow.com/questions/44468553/godaddy-ssl-certificate-installatio
 
 
 ***
-1. sudo systemctl status tomcat9
+1. sudo systemctl status tomcat10
 2. CATALINA_HOME="/usr/share/tomcat"
 3. backup war
 4. sudo cp /opt/tomcat/webapps/ProductLicense.war /home/wizard/backup/ProductLicense.war
 5. deploy
 6. sudo cp /home/wizard/ProductLicense.war /opt/tomcat/webapps/ProductLicense.war 
 7. stop
-8. sudo systemctl stop tomcat9
-9. sudo systemctl start tomcat9
-10. sudo systemctl status tomcat9
+8. sudo systemctl stop tomcat10
+9. sudo systemctl start tomcat10
+10. sudo systemctl status tomcat10
 
 tomcat batman123#
 
