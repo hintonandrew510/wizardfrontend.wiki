@@ -4,53 +4,30 @@
 
 * Download  GoDaddy Tomcat zip contents to server to new server folder name like 2025SSL
 
-* Certificate Signing Request file is part of the Tomcat.zip file for example fff23c14109f461b.crt 
-*  **key store passwword = changeit**
-* Generate the Tomcat KeyStore
-* **keytool -keysize 2048 -genkey -alias tomcat -keyalg RSA -keystore tomcat.keystore2025**
-* This step creates the keystore file all right, but more importantly it creates the keypair, of type RSA.
-* Generate the Certificate KeyStore
-* **keytool -genkey -alias tomcatCert -keyalg RSA -keystore tomcat.keystore2025**
-
-* Merge certs into one file
-* **cat fd423c14109f461b.crt gd_bundle-g2-g1.crt > combinedcerts**
-* Create P12 keystore
-* **keytool -importkeystore -srckeystore tomcat.keystore2025 -destkeystore tomcatkey.p12 -deststoretype PKCS12 -storepass changeit**
-* Generate PEM
-* **openssl pkcs12 -in tomcatkey.p12 -out tomcatkey.pem -nodes**
-* Exporting remaining CRT files to keystore...
-* **openssl pkcs12 -export -chain -CAfile gd_bundle-g2.crt -in combinedcerts -inkey tomcatkey.pem -out new.tomcat.keystore -name tomcat -passout pass:changeit**
-* ignore this error
-* **And in this last step I'm getting the following error: "No certificate matches private key"**
-*You can run the following command to list the content of your keystore file (and alias name):
-* **keytool -v -list -keystore new.tomcat.keystore
-
-
-* find apache-tomcat-10.1.44 folder
-* **sudo systemctl status tomcat10
-* **cd /opt/apache-tomcat-10.1.44/conf**
-* make backup of server.xml
-* **cp server.xml server.xml26oct2024**
-* make backup of new.tomcat.keystore
-* **cp new.tomcat.keystore new.tomcat.keystoreoct2024**
-* edit serverl.xml
-* **nano server.xml**
-* find **Certificate certificateKeystoreFile="conf/new.tomcat.keystore"type="RSA"**
-
-* keytool -import -alias tomcat -file combinedcerts -keypass keypass -keystore keystore2024.jks -storepass changeit
-* cp keystore2024.jks /opt/apache-tomcat-10.1.44/conf
-
-* openssl x509 -outform der -in fd423c14109f461b.pem -out fd423c14109f461b.der
-* openssl x509 -outform der -in gdig2.crt.pem -out gdig2.crt.der
-* keytool -import -alias tomcat -keystore keystore2024.jks -file certificate.der
-
-* cat fd423c14109f461b.crt gd_bundle-g2-g1.crt certificate.der gdig2.crt.der> allcombinedcerts
-* keytool -import -alias tomcat -file allcombinedcerts -keypass keypass -keystore keystore2024.jks -storepass changeit
+* create new directory like /home/wizard/2026ssl
+* download files from go daddy to /home/wizard/2026ssl
+* backup keystroke
+* cp /opt/apache-tomcat-10.1.44/conf/new.tomcat.keystore oldback.keystore 
+* copy existing keystone to /home/wizard/2026ssl 
+* cd /home/wizard/2026ssl
+* cp /opt/apache-tomcat-10.1.44/conf/new.tomcat.keystore .
+* Import the Root and Intermediate Certificates
+* keytool -import -trustcacerts -alias gd_bundleX -file gd_bundle-g2-g1.crt -keystore new.tomcat.keystore
+* Import your Primary Domain Certificate
+* Replace your_alias_name with the exact alias used when you first generated the CSR.
+* Replace yourdomain.crt with the actual filename of your primary certificate file.
+* Import the main certificate file issued for your domain using the same alias as the original private key entry in your keystore (often * "tomcat", "server", or your domain name). This replaces the old certificate associated with your private key.
+* keytool -import -trustcacerts -alias tomcat -file 29XXXn.crt -keystore new.tomcat.keystore
+* Verify the Installation
+* keytool -list -v -keystore new.tomcat.keystore
+* copy new keystone
+* cp new.tomcat.keystore /opt/apache-tomcat-10.1.44/conf/.
+* Restart your Server
+* **sudo systemctl status tomcat10**
+* **sudo systemctl stop tomcat10**
+* **sudo systemctl start tomcat10**
 
 
-* keytool -import -alias root -keystore new.tomcat.keystore -trustcacerts -file gd_bundle-g2-g1.crt -storepass changeit
-
-* keytool -import -alias tomcat -keystore new.tomcat.keystore -trustcacerts -file fd423c14109f461b.crt -storepass changeit
 
 
 
