@@ -10,7 +10,7 @@
 * **keytool -keysize 2048 -genkey -alias tomcat -keyalg RSA -keystore tomcat.keystore2025**
 * This step creates the keystore file all right, but more importantly it creates the keypair, of type RSA.
 * Generate the Certificate KeyStore
-* **keytool -genkey -alias tomcatCert -keyalg RSA -keystore tomcat.keystore2024**
+* **keytool -genkey -alias tomcatCert -keyalg RSA -keystore tomcat.keystore2025**
 
 * Merge certs into one file
 * **cat fd423c14109f461b.crt gd_bundle-g2-g1.crt > combinedcerts**
