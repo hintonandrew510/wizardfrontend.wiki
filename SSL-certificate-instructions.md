@@ -26,9 +26,9 @@
 * **keytool -v -list -keystore new.tomcat.keystore
 
 
-* find tomcat9 folder
+* find apache-tomcat-10.1.44 folder
 * **sudo systemctl status tomcat9**
-* **cd /opt/apache-tomcat-9.0.80/conf**
+* **cd /opt/apache-tomcat-10.1.44/conf**
 * make backup of server.xml
 * **cp server.xml server.xml26oct2024**
 * make backup of new.tomcat.keystore
@@ -38,7 +38,7 @@
 * find **Certificate certificateKeystoreFile="conf/new.tomcat.keystore"type="RSA"**
 
 * keytool -import -alias tomcat -file combinedcerts -keypass keypass -keystore keystore2024.jks -storepass changeit
-* cp keystore2024.jks /opt/apache-tomcat-9.0.80/conf
+* cp keystore2024.jks /opt/apache-tomcat-10.1.44/conf
 
 * openssl x509 -outform der -in fd423c14109f461b.pem -out fd423c14109f461b.der
 * openssl x509 -outform der -in gdig2.crt.pem -out gdig2.crt.der
