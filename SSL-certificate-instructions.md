@@ -27,7 +27,7 @@
 
 
 * find apache-tomcat-10.1.44 folder
-* **sudo systemctl status tomcat9**
+* **sudo systemctl status tomcat10
 * **cd /opt/apache-tomcat-10.1.44/conf**
 * make backup of server.xml
 * **cp server.xml server.xml26oct2024**
