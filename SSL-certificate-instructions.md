@@ -7,7 +7,7 @@
 * Certificate Signing Request file is part of the Tomcat.zip file for example fff23c14109f461b.crt 
 *  **key store passwword = changeit**
 * Generate the Tomcat KeyStore
-* **keytool -keysize 2048 -genkey -alias tomcat -keyalg RSA -keystore tomcat.keystore2024**
+* **keytool -keysize 2048 -genkey -alias tomcat -keyalg RSA -keystore tomcat.keystore2025**
 * This step creates the keystore file all right, but more importantly it creates the keypair, of type RSA.
 * Generate the Certificate KeyStore
 * **keytool -genkey -alias tomcatCert -keyalg RSA -keystore tomcat.keystore2024**
@@ -15,7 +15,7 @@
 * Merge certs into one file
 * **cat fd423c14109f461b.crt gd_bundle-g2-g1.crt > combinedcerts**
 * Create P12 keystore
-* **keytool -importkeystore -srckeystore tomcat.keystore2024 -destkeystore tomcatkey.p12 -deststoretype PKCS12 -storepass changeit**
+* **keytool -importkeystore -srckeystore tomcat.keystore2025 -destkeystore tomcatkey.p12 -deststoretype PKCS12 -storepass changeit**
 * Generate PEM
 * **openssl pkcs12 -in tomcatkey.p12 -out tomcatkey.pem -nodes**
 * Exporting remaining CRT files to keystore...
