@@ -8,7 +8,10 @@
 
 
 ***
-sudo cp /home/wizard/backup/scrs.war /opt/tomcat/webapps/scr.war
+cp /opt/apache-tomcat-10.1.44/webapps/scr.war /home/wizard/backup/.
+sudo cp /home/wizard/deploy/scr.war /opt/apache-tomcat-10.1.44/webapps/scr.war
+
+
 
 
 ***
