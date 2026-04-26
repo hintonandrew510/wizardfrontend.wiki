@@ -4,6 +4,7 @@
 4. ftp://wizard@97.74.232.85 Superman123#
 #4. ftp://97.74.232.85 wizard Superman123#
 5. ssh wizard@97.74.232.85  Superman123#
+6. sudo cp /home/wizard/deploy/scr.war /opt/apache-tomcat-10.1.44
 6. Deploy sudo cp /home/wizard/scrs.war /opt/tomcat/webapps/scr.war
 
 
