@@ -1,29 +1,9 @@
-https://devspaces.apps.sandbox-m3.1530.p1.openshiftapps.com/andrewalexanderhinto/wizardfrontend/3100/
-*****
-apache-tomcat-9.0.80
-*****
-mysql --host=db-mysql-nyc1-75629-do-user-13210603-0.b.db.ondigitalocean.com --user=license --port=25060 --password=AVNS_mOUXndVvrMMxFzVCCPH license
-*****
-mysqldump --host=db-mysql-nyc1-75629-do-user-13210603-0.b.db.ondigitalocean.com --user=license --port=25060 --password=AVNS_mOUXndVvrMMxFzVCCPH license > database_name.sql
 
 *****
-select address, emailaddress,start_date,end_date from contact where address = 'tfinley@dbcradio.com';
-*****
-ALTER TABLE contact MODIFY start_date TIMESTAMP;
-ALTER TABLE contact Modify column start_date varchar(10);  
+
 *****
 Google server user 21243086  password Wizardfix2024!$
-****
-https://uptimerobot.com/dashboard#newMonitor hintonandrew510@gmail ahinton321
-***
-Google cloud mysql database
-*https://console.cloud.google.com/sql/instances/wizard/connections/networking?project=notional-access-370914
-*google account hintonandrew510@gmail.com
 
-*test database connect nc -z -w1 35.184.42.189 3306
-*echo X | telnet -e X 35.184.42.189 3306
-*mysql -u license -h 35.184.42.189 -p license
-***
 cron jobs /etc/cron.daily database 
 /home/wizard
 
