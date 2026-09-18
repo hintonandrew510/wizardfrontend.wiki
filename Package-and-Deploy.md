@@ -3,7 +3,7 @@
 3. upload war to server
 4. ftp://wizard@97.74.232.85 Superman123#
 #4. ftp://97.74.232.85 wizard Superman123#
-1. cd - to home directory  cd /Users/andrewhinton/Documents/GitHub/wizardfrontendToday/mavenprojectSCR/target
+1.     cd /Users/andrewhinton/Documents/GitHub/wizardfrontendToday/mavenprojectSCR/target
 1.     sftp wizard@97.74.232.85
 1.     cd deploy
 1.     put scr.war
