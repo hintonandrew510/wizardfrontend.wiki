@@ -8,6 +8,7 @@
 1.     cd deploy
 1.     put scr.war
 1.     sudo cp /home/wizard/deploy/scr.war /opt/apache-tomcat-10.1.44/webapps/scr.war
+1.     ssh wizard@97.74.232.85 Superman123#
 5. ssh wizard@97.74.232.85  Superman123#
 6. sudo cp /home/wizard/deploy/scr.war /opt/apache-tomcat-10.1.44/webapps/scr.war
 6. Deploy sudo cp /home/wizard/scrs.war /opt/tomcat/webapps/scr.war
